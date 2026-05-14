@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="bg">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>24 МАЙ | ПГЕЕ "КОНСТАНТИН ФОТИНОВ"</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;700;900&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div id="loader">Зареждане на историята...</div>
+
+    <nav>
+        <div class="nav-content">
+            <div class="logo">ФОТИНОВ <span>БУРГАС</span></div>
+            <ul class="nav-links">
+                <li><a href="#history">История</a></li>
+                <li><a href="#gallery">Галерия</a></li>
+                <li><a href="#school">Електрото</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-text">
+            <h1 class="fade-in">Светлината на Буквите</h1>
+            <p class="fade-in">Ден на българската просвета, култура и славянската книжовност</p>
+            <button class="cta-btn" onclick="openModal('main-info')">Научи повече за празника</button>
+        </div>
+    </header>
+
+    <section id="gallery" class="gallery-section">
+        <h2 class="section-title">Символите на 24 Май</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item" onclick="openModal('cyrillic')">
+                <img src="https://images.unsplash.com/photo-1551029506-0807df4e2031?auto=format&fit=crop&w=800&q=80" alt="Кирилица">
+                <div class="img-desc">Азбуката ни</div>
+            </div>
+            <div class="gallery-item" onclick="openModal('brothers')">
+                <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=800&q=80" alt="Кирил и Методий">
+                <div class="img-desc">Светите Братя</div>
+            </div>
+            <div class="gallery-item" onclick="openModal('tradition')">
+                <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=80" alt="Традиция">
+                <div class="img-desc">Празникът в Бургас</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="school" class="school-promo">
+        <div class="school-content">
+            <span class="tag">Гордостта на Бургас</span>
+            <h2>ПГЕЕ "Константин Фотинов"</h2>
+            <p>Ние в "Електрото" сме наследници на делото на Фотинов. Съчетаваме вековната ни писменост с модерните технологии и изкуствения интелект.</p>
+            <div class="btn-group">
+                <button class="btn-white" onclick="openModal('fotinov')">Кой е Фотинов?</button>
+                <button class="btn-outline" onclick="window.open('https://pgee-bourgas.com/', '_blank')">Сайт на ПГЕЕ</button>
+            </div>
+        </div>
+    </section>
+
+    <div id="infoModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <div id="modal-body">
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Проект по случай 24 май | Ученик на ПГЕЕ "Константин Фотинов" | Бургас</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
